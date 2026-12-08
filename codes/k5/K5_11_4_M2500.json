@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "representation": "coset_union",
+  "q": 5,
+  "n": 11,
+  "R": 4,
+  "M": 2500,
+  "subcode_type": "linear",
+  "subcode_dim": 4,
+  "redundancy": 7,
+  "num_cosets": 4,
+  "num_patches": 0,
+  "H": [
+    "10000001011",
+    "01000000132",
+    "00100002443",
+    "00010003143",
+    "00001001342",
+    "00000100313",
+    "00000013332"
+  ],
+  "coset_leaders": [
+    "00000000000",
+    "01202200000",
+    "03101100000",
+    "04303300000"
+  ],
+  "patches": [],
+  "lb_keri": 535,
+  "ub_keri": 3125,
+  "lb_2026": 546,
+  "ub_2026": 2875,
+  "ub_2026_source": "Patzdorf (2026)"
+}
